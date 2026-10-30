@@ -5,7 +5,7 @@ Use it from the CLI, a terminal app (TUI), or the Telegram bot [@langsuite_bot](
 
 | | |
 |---|---|
-| Version | 1.0.0 release candidate (not yet on PyPI; releases come from signed tags) |
+| Version | 1.0.0, [on PyPI](https://pypi.org/project/langsuite/) (releases come from signed tags) |
 | Base | 5,414 languages · 178 features · 23,752 sourced assertions (PLDB + GitHub Linguist) |
 | Licence | Code MIT; share-alike data in separate packs |
 | Hosted service | **Not deployed.** Everything runs locally on the free plan |

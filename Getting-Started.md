@@ -10,15 +10,20 @@
 
 ## Install
 
-langsuite 1.0.0 is **not on PyPI yet** (publishing is tag-triggered and nothing is tagged). Install from source:
+langsuite 1.0.0 is on [PyPI](https://pypi.org/project/langsuite/):
+
+```sh
+pipx install langsuite           # or: uv tool install langsuite
+langsuite --version              # langsuite 1.0.0
+```
+
+From source:
 
 ```sh
 git clone https://github.com/ao3575911/langsuite && cd langsuite
 uv sync
 uv run langsuite --version      # langsuite 1.0.0
 ```
-
-Once released: `pipx install langsuite` or `uv tool install langsuite`.
 
 ## First five minutes
 

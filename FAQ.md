@@ -1,6 +1,6 @@
 # FAQ
 
-**Is langsuite on PyPI?** Not yet. 1.0.0 is a release candidate; releases are published from signed tags. Install from source ([[Getting Started]]).
+**Is langsuite on PyPI?** Yes: `pipx install langsuite` installs 1.0.0. Releases are published from signed tags ([[Getting Started]]).
 
 **Does it use an LLM?** No. `ask` and `guide` use templates over the knowledge base, and every sentence is cited or there is no answer. LLM explanations are planned, not built.
 
