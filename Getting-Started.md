@@ -68,10 +68,14 @@ https://raw.githubusercontent.com/github-linguist/linguist/main/lib/linguist/lan
 |---|---|
 | 0 | OK |
 | 1 | Verification failed |
-| 2 | No result |
+| 2 | No result, or bad input (unknown option, bad value) |
 | 3 | Data error (e.g. a finding no longer reproduces) |
 | 4 | Auth (e.g. `login` while the hosted service is not live) |
 | 5 | Quota reached |
+| 70 | Unexpected internal error: rerun with `--debug` and [report it](https://github.com/ao3575911/langsuite/issues) |
+| 130 | Interrupted (Ctrl-C) |
+
+Errors print one `error:` line and a `hint:` line on stderr, never a traceback; `--debug` shows it.
 
 ## Where data lives
 
