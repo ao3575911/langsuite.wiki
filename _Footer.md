@@ -1,0 +1,1 @@
+langsuite 1.0.0 RC · [Repository](https://github.com/ao3575911/langsuite) · [Docs site](https://ao3575911.github.io/langsuite/) · [@langsuite_bot](https://t.me/langsuite_bot) · [Discussions](https://github.com/ao3575911/langsuite/discussions) · [Report an issue](https://github.com/ao3575911/langsuite/issues/new/choose) · Code MIT
